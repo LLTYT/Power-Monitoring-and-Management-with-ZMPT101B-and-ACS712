@@ -850,7 +850,7 @@ void processKey(char key) {
         updateKeyboardDisplay();
       }
       break;
-    case '3':
+    case 'A':
       processRechargeCode();
       displayText = "";
       break;
